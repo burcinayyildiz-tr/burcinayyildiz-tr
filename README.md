@@ -20,29 +20,21 @@ I'm passionate about **Data Science and Backend Development**. I enjoy learning 
 
 ## 🛠️ Tech Stack
 
-### 💻 Programming Languages
+**Programming Languages**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=java,cs](https://skillicons.dev/icons?i=java,cs)" />
-\</p>
+![Java and CSharp](https://skillicons.dev/icons?i=java,cs)
 
-### 🗄️ Database Technologies
+**Database Technologies**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=mssql](https://skillicons.dev/icons?i=mssql)" />
-\</p>
+![SQL Server](https://skillicons.dev/icons?i=mssql)
 
-### ⚙️ IDEs & Development Tools
+**IDEs & Development Tools**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=vscode,idea,visualstudio](https://skillicons.dev/icons?i=vscode,idea,visualstudio)" />
-\</p>
+![VS Code, IntelliJ IDEA, Visual Studio](https://skillicons.dev/icons?i=vscode,idea,visualstudio)
 
-### 🔧 Version Control
+**Version Control**
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github](https://skillicons.dev/icons?i=git,github)" />
-\</p>
+![Git and GitHub](https://skillicons.dev/icons?i=git,github)
 
 ---
 
@@ -58,16 +50,15 @@ I'm passionate about **Data Science and Backend Development**. I enjoy learning 
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=burcinayyildiz-tr&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=burcinayyildiz-tr\&show_icons=true\&theme=tokyonight\&hide_border=true)" />
-&#x20; \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=burcinayyildiz-tr&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=burcinayyildiz-tr\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=burcinayyildiz-tr&show_icons=true&theme=tokyonight&hide_border=true)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=burcinayyildiz-tr&layout=compact&theme=tokyonight&hide_border=true)
 
 ---
 
 ## 📈 Contribution Graph
 
-\<p align="center">   \<img src="[https://github-readme-activity-graph.vercel.app/graph?username=burcinayyildiz-tr&theme=tokyo-night&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=burcinayyildiz-tr\&theme=tokyo-night\&hide_border=true)" width="100%" /> \</p>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=burcinayyildiz-tr&theme=tokyo-night&hide_border=true)
 
 ---
 
