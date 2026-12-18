@@ -58,9 +58,7 @@ I'm passionate about **Data Science and Backend Development**. I enjoy learning 
 
 ## 📈 Contribution Graph
 
-![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=burcinayyildiz-tr&theme=tokyo-night&hide_border=true)
-
----
+![GitHub Contribution Graph](https://ghchart.rshah.org/409ba5/burcinayyildiz-tr)
 
 ## 🤝 Let's Connect!
 
